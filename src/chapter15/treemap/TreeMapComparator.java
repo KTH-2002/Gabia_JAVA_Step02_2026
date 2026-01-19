@@ -13,6 +13,10 @@ public class TreeMapComparator {
 		scoreMap.put(1002, 80);
 		
 		System.out.println("전체 출력: "+scoreMap);
+		
+		
+		System.out.println("가장 큰 학생 번호: "+scoreMap.firstKey());
+		System.out.println("가장 작은 학생 번호: "+scoreMap.lastkey);
 	}
 
 }

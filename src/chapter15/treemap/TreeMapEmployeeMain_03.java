@@ -9,11 +9,11 @@ public class TreeMapEmployeeMain_03 {
 	public static void main(String[] args) {
 		TreeMap<Integer, Employee> employemap = new TreeMap<Integer, Employee>();
 		
-		Employee id;
+	
 //		Employee member1 = new Employee ("Alice", 30);
-		employemap.put(102,new Employee("Bob", 25));
-		employemap.put(104, new Employee("cr", 30));
-		employemap.put(105,new Employee("da", 28));
+		Employee put = employemap.put(102,new Employee("Bob", 25));
+		Employee put2 = employemap.put(104, new Employee("cr", 30));
+		Employee put3 = employemap.put(105,new Employee("da", 28));
 	
 
 		System.out.println("== 학생 성적 출력(이름순 정렬)==");
